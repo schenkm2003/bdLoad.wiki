@@ -1,5 +1,3 @@
-# How is it going on?
-
 Let's see what I've already done and what is needed to release
 the first version to the wild.
 
